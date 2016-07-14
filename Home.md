@@ -31,3 +31,23 @@ The most basic usage involves two main actors: **View** and **ViewModel**
     <Button Command="{Binding TestCommand}" />
 
 In this simplistic scenario we see clean separation between view and its view-model, lazy initialization of the command and small portion of **ActionCommand** API. More to come!
+
+# Conditions
+
+***
+
+Lots of times you would want the presentation element to change its visual state according to a certain predicate. The easiest way to achieve this would be via **When** function:
+ 
+     var command = ActionCommand.When(CanExecute).Do(SomeMeaningfulWork);
+
+     void bool CanExecute()
+     {  
+       //always on
+       return true;
+     }
+
+     void SomeMeaningfulWork()
+     {
+       //just chillin'
+       return;
+     }
