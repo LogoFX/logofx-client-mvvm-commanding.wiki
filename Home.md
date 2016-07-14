@@ -7,7 +7,27 @@ You will find here various examples of using the command, ranging from the simpl
 ***
 
 
-
-
-
 The package contains two parts: **Core** which is a PCL with Profile 111 and **Platform** which contains platform-specific assemblies. The supported platforms include: .NET, Windows 8.1, Windows Phone 8.1 and UWP.
+
+# Basic usage
+
+***
+
+The most basic usage involves two main actors: **View** and **ViewModel**
+
+**ViewModel**
+
+    private ICommand _testCommand;
+    public ICommand TestCommand 
+    {
+        get 
+        {
+              return _testCommand ?? (_testCommand = ActionCommand.Do(SomeInternalHandling)); 
+        }
+    }
+
+**View**
+
+    <Button Command="{Binding TestCommand}" />
+
+In this simplistic scenario we see clean separation between view and its view-model, lazy initialization of the command and small portion of **ActionCommand** API. More to come!
