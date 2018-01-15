@@ -7,7 +7,7 @@ You will find here various examples of using the command, ranging from the simpl
 ***
 
 
-The package contains two parts: **Core** which is a PCL with Profile 111 and **Platform** which contains platform-specific assemblies. The supported platforms include: .NET, Windows 8.1, Windows Phone 8.1 and UWP.
+The package contains two parts: **Core** which supports .NETStandard 1.3 and 2.0 **Platform** which contains platform-specific assemblies. The supported platforms include: .NET, and UWP.
 
 # Basic usage
 
