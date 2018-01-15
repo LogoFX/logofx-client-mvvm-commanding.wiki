@@ -9,6 +9,15 @@ You will find here various examples of using the command, ranging from the simpl
 
 The package contains two parts: **Core** which supports .NETStandard 1.3 and 2.0 **Platform** which contains platform-specific assemblies. The supported platforms include: .NET, and UWP.
 
+# Bootstrapping
+
+***
+
+The package contains platform-speficic means of command manager initialization.
+Use the following line inside the bootstrapper code:
+
+    bootstrapper.UseCommanding();
+
 # Basic usage
 
 ***
